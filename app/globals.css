@@ -2,7 +2,7 @@
 
 :root {
   --background: #ffffff;
-  --foreground: #171717;
+  --foreground: #fcfcfc;
 }
 
 @theme inline {
@@ -14,13 +14,19 @@
 
 @media (prefers-color-scheme: dark) {
   :root {
-    --background: #0a0a0a;
+    --background: #e7e7e7;
     --foreground: #ededed;
   }
 }
 
 body {
-  background: var(--background);
+
   color: var(--foreground);
   font-family: Arial, Helvetica, sans-serif;
+}
+.w0 {
+  width: 1.75rem;
+}
+.bbg:hover {
+  background-color: #ffffff2c;
 }
